@@ -1,6 +1,8 @@
-You can start from a working template on [CodeSandbox](https://codesandbox.io/s/pixel-animator-starter-od1oy) or [Glitch](https://glitch.com/edit/#!/remix/pixel-animator). Beyond that, you have two options:
+There are a few different ways to get yourself up and running:
 
-- Intall with NPM
+- [Remix the Glitch project](https://glitch.com/edit/#!/remix/pixel-animator)
+- [Fork the CodeSandbox template](https://codesandbox.io/s/pixel-animator-starter-od1oy)
+- Install with NPM
 - Load the script from the web
 
 ## Install with NPM
