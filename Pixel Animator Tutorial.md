@@ -18,7 +18,7 @@ Since `colorize` runs for every pixel in every frame, simply returning a blue va
 
 ![A blue square](./example-1-2-green-row.gif)
 
-Here each pixel says to itself, "_If I'm in the third row, color me green. If not, color me blue_".
+Here each pixel says "_If I'm in the third row, color me green. If not, color me blue_".
 
 ```js
 function colorize(pixel) {
@@ -38,7 +38,7 @@ We can use the `pixel` argument to ask questions about the current pixel's locat
 
 ![A blue square](./example-1-3-green-dot.gif)
 
-Here each pixel says to itself, "_If I'm in the third row and the sixth column, color me green. If not, color me blue_".
+Here each pixel says "_If I'm in the third row and the sixth column, color me green. If not, color me blue_".
 
 ```js
 function colorize(pixel) {
@@ -58,7 +58,7 @@ This step adds a second part to the question, asking which column the pixel is i
 
 ![A blue square](./example-1-4-blinking-dot.gif)
 
-Here each pixel says to itself, "_If I'm in the sixth column, third row, and the frame I belong to has an even number, I color me green. If not, color me blue_".
+Here each pixel says "_If I'm in the sixth column, third row, and my frame has an even number, color me green. If not, color me blue_".
 
 ```js
 function colorize({ column, row, frame }) {
@@ -70,7 +70,7 @@ function colorize({ column, row, frame }) {
 }
 ```
 
-Note: We destructured the `pixel` argument into `{ column, row, frame }` just to keep things tidy.
+At this point we'll destructure the `pixel` argument into `{ column, row, frame }` to keep things tidy.
 
 This step adds a third part to the question asking about which _frame_ the current pixel is in. The question "_Is my frame number even?_" translates to the expression `frame % 2 == 0` in the `if` statement. The frame number increases as time passes, counting up one by one. While the frame number is even, you'll see a green pixel in the position given by `row == 2 && column == 5`. The passage of time causes the green pixel to blink on and off.
 
