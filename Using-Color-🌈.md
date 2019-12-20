@@ -1,4 +1,4 @@
-Pixel Animator lets you express the colors you want to to render in a few different ways.
+Pixel Animator lets you express color in a few different ways.
 
 ## Color names
 
