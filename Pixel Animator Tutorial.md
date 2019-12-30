@@ -4,7 +4,7 @@ To start, you'll need an HTML document like the example below and a modern web b
 <html>
   <head>
     <!-- Load the Pixel Animator library -->
-    <script src="https://unpkg.com/pixel-animator/pixel-animator.js"></script>
+    <script src="https://unpkg.com/pixel-animator/main.js"></script>
   </head>
   <body>
     <!-- Add an element to host your animation -->
@@ -136,3 +136,7 @@ function colorize({ column, row, frame }) {
 ```
 
 <small>[Try this code](https://glitch.com/edit/#!/pixel-animator-tutorial?path=05-moving-dot.js)</small>
+
+## Beyond `"lime"` and `"purple"`
+
+Pixel Animator lets you express color in a few different ways. Read more on the page about [Using Color](https://github.com/grough/pixel-animator/wiki/Using-Color) page.

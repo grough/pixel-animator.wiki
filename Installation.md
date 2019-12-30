@@ -1,11 +1,4 @@
-There are a few different ways to get yourself up and running:
-
-- [Remix the Glitch project](https://glitch.com/edit/#!/remix/pixel-animator)
-- [Fork the CodeSandbox template](https://codesandbox.io/s/pixel-animator-starter-od1oy)
-- Load the script from the web
-- or install with NPM
-
-Start with a template on [Glitch](https://glitch.com/edit/#!/remix/pixel-animator) or [CodeSandbox](https://codesandbox.io/s/pixel-animator-starter-od1oy).
+The quickest way to get started is to use a template from [Glitch](https://glitch.com/edit/#!/remix/pixel-animator) or [CodePen](https://codepen.io/grough/pen/JjdoYoa?editors=1000). If you want to make your own web page or install the Node.js module, read on.
 
 ## Load the script from the web
 
@@ -14,7 +7,7 @@ You can load the `pixel-animator.js` file from the web into your own HTML page. 
 ```html
 <html>
   <head>
-    <script src="https://unpkg.com/pixel-animator/pixel-animator.js"></script>
+    <script src="https://unpkg.com/pixel-animator/main.js"></script>
   </head>
   <body>
     <div id="my-animation"></div>
@@ -39,3 +32,5 @@ then load the module.
 ```js
 const PixelAnimator = require("pixel-animator");
 ```
+
+Want to render you animation somewhere other than a web browser? Check out the notes on [alternative rendering](https://github.com/grough/pixel-animator/wiki/Alternative-Rendering).

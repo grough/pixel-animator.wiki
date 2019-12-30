@@ -1,5 +1,7 @@
 ## Writing an optional `evolve` function
 
-Writing an `evolve` function will let you make more interesting things that can't be done with `colorize` alone. It's job is to mutate and forward information from one frame to the next and allows you work with other kinds of data beyond color.
+Writing an `evolve` function lets you make more interesting things that can't be done with `colorize` alone. `evolve`'s job is to mutate and pass information from one frame to the next, and it lets you work with other types of data beyond color.
 
-_\* I'll write more later, but `evolve` is a supported feature. See [cellular automata](https://en.wikipedia.org/wiki/Cellular_automaton) for now._
+See the [Pixel Animator + Conway's Game of Life](https://glitch.com/~pixel-life) example for now.
+
+[![Conway's Game of Life with Pixel Animator](example-conway-life.gif)](https://glitch.com/~pixel-life)
