@@ -28,7 +28,7 @@ The rest of this tutorial is about a property on the animation object named `col
 
 ## Writing a `colorize` function
 
-To make an animation, you need to write a special kind of function named `colorize`, similar in principle to a [shader](https://thebookofshaders.com/01/). Your `colorize` function's job is to convert a pixel's position in space and time into a [color](https://github.com/grough/pixel-animator/wiki/Using-Color-%F0%9F%8C%88).
+To make an animation, you need to write a special kind of function named `colorize`, similar in principle to a [shader](https://thebookofshaders.com/01/). Your `colorize` function's job is to convert a pixel's position in space and time into a [color](https://github.com/grough/pixel-animator/wiki/Using-Color).
 
 The following steps develop a simple example of such a function in five parts, each of which can be viewed and edited at [glitch.com/~pixel-animator-tutorial](https://glitch.com/~pixel-animator-tutorial).
 
