@@ -4,7 +4,7 @@ To start, you'll need an HTML document like the example below and a modern web b
 <html>
   <head>
     <!-- Load the Pixel Animator library -->
-    <script src="https://unpkg.com/pixel-animator/main.js"></script>
+    <script src="https://unpkg.com/pixel-animator@1/main.js"></script>
   </head>
   <body>
     <!-- Add an element to host your animation -->
